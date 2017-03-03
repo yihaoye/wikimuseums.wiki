@@ -1,1 +1,1 @@
-{"Museum":{"Auckland-War-Memorial-Museum":{"Spitfire":{},"Zero":{}},"Auckland-Art-Gallery":{"Blue-Chinese-Vase":{},"The-Kiss":{}}}}
+{"Auckland-War-Memorial-Museum":{"Spitfire":{},"Zero":{}},"Auckland-Art-Gallery":{"Blue-Chinese-Vase":{},"The-Kiss":{}}}
