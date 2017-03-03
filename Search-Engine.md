@@ -1,28 +1,24 @@
 {
-  "firstName": "John",
-  "lastName": "Smith",
-  "isAlive": true,
-  "age": 25,
-  "address": {
-    "streetAddress": "21 2nd Street",
-    "city": "New York",
-    "state": "NY",
-    "postalCode": "10021-3100"
-  },
-  "phoneNumbers": [
-    {
-      "type": "home",
-      "number": "212 555-1234"
+  "Museum": {
+    "Auckland War Memorial Museum": {
+      "Exhibit": {
+        "Spitfire": {},
+        "Zero": {}
+      },
+      "geo": {
+        "Latitude": -36.860384, 
+        "Longitude": 174.777822
+      }
     },
-    {
-      "type": "office",
-      "number": "646 555-4567"
-    },
-    {
-      "type": "mobile",
-      "number": "123 456-7890"
+    "Auckland Art Gallery": {
+      "Exhibit": {
+        "Blue Chinese Vase": {},
+        "The Kiss": {}
+      },
+      "geo": {
+        Latitude: -36.851354, 
+        Longitude: 174.766237
+      }
     }
-  ],
-  "children": [],
-  "spouse": null
+  }
 }
