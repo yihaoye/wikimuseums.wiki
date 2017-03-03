@@ -1,1 +1,1 @@
-{}
+{"Auckland-War-Memorial-Museum":{"Latitude":-36.860384,"Longitude":174.777822},"Auckland-Art-Gallery":{Latitude:-36.851354,Longitude:174.766237}}
