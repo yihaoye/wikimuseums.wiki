@@ -6,6 +6,9 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wikiquake.gif" width="50%" />
 
+<a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
+
+
 <audio controls>
   <source src="horse.ogg" type="audio/ogg">
   <source src="horse.mp3" type="audio/mpeg">
