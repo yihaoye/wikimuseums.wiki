@@ -1,7 +1,7 @@
 {
   "Museum": {
     "Auckland War Memorial Museum": {
-      "Exhibit": {
+      "Collection": {
         "Spitfire": {},
         "Zero": {}
       },
@@ -11,7 +11,7 @@
       }
     },
     "Auckland Art Gallery": {
-      "Exhibit": {
+      "Collection": {
         "Blue Chinese Vase": {},
         "The Kiss": {}
       },
