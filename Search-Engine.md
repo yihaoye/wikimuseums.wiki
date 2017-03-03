@@ -1,6 +1,6 @@
 {
   "Museum": {
-    "Auckland War Memorial Museum": {
+    "Auckland-War-Memorial-Museum": {
       "Collection": {
         "Spitfire": {},
         "Zero": {}
@@ -10,10 +10,10 @@
         "Longitude": 174.777822
       }
     },
-    "Auckland Art Gallery": {
+    "Auckland-Art-Gallery": {
       "Collection": {
-        "Blue Chinese Vase": {},
-        "The Kiss": {}
+        "Blue-Chinese-Vase": {},
+        "The-Kiss": {}
       },
       "geo": {
         Latitude: -36.851354, 
