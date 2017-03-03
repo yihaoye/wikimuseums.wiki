@@ -4,6 +4,12 @@
 
 <img src="http://6088-presscdn-0-26.pagely.netdna-cdn.com/wp-content/uploads/2014/04/Wikipedia.jpg" width="50%" />
 
+<audio controls>
+  <source src="horse.ogg" type="audio/ogg">
+  <source src="horse.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+
 <script>
 var x = document.getElementById("");
 </script>
