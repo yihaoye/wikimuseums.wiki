@@ -1,2 +1,2 @@
-Welcome to the Antique-Introduction wiki!
+Welcome to the Wikimuseums!
 
