@@ -3,6 +3,8 @@
 ### sub title
 normal content
 
+![wiki-image](http://6088-presscdn-0-26.pagely.netdna-cdn.com/wp-content/uploads/2014/04/Wikipedia.jpg)
+
 <img src="http://6088-presscdn-0-26.pagely.netdna-cdn.com/wp-content/uploads/2014/04/Wikipedia.jpg" width="50%" />
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wikiquake.gif" width="50%" />
